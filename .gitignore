@@ -1,0 +1,6 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+myvenv/
+backend/config/__pycache__/
+backend/lampabejelento/__pycache__/
+backend/lampabejelento/migrations/
